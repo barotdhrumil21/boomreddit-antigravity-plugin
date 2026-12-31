@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "boomreddit",
+  "displayName": "BoomReddit — Reddit Marketing & Lead Finder",
+  "version": "1.0.0",
+  "description": "Reddit social listening, lead generation, and audience research: find high-intent buyer threads, check subreddit rules and AI-cited threads, and draft helpful replies in your voice.",
+  "logo": "icon.png",
+  "suggestedPrompts": [
+    "Find active subreddits where B2B SaaS founders ask for product recommendations",
+    "Find Reddit threads in my category that rank on Google and get cited by AI",
+    "Show my top Reddit lead opportunities this week and draft a helpful reply"
+  ],
+  "author": {
+    "name": "Vynara",
+    "url": "https://boomreddit.com"
+  },
+  "homepage": "https://boomreddit.com/ai-connector/",
+  "repository": "https://github.com/barotdhrumil21/boomreddit-antigravity-plugin"
+}
